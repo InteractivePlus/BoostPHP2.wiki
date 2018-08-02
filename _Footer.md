@@ -1,0 +1,1 @@
+ [形随意动](https://www.interactiveplus.org/)对此用户手册保留版权.
